@@ -1,0 +1,27 @@
+{
+  "name": "greenkart-playwright-e2e",
+  "version": "1.0.0",
+  "description": "Professional Playwright E2E framework for GreenKart demo store (Page Object Model, JavaScript)",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed --project=chromium",
+    "test:ui": "playwright test --ui",
+    "test:chromium": "playwright test --project=chromium",
+    "report": "playwright show-report",
+    "screenshots:docs": "DOCUMENTATION_SCREENSHOT=true playwright test --project=chromium"
+  },
+  "keywords": [
+    "playwright",
+    "e2e",
+    "testing",
+    "page-object-model",
+    "javascript"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.60.0"
+  }
+}
